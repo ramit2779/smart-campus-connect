@@ -1,0 +1,58 @@
+[
+  {
+    "id": "t1",
+    "name": "Web Dev Project",
+    "description": "Building a full-stack campus portal with React and Node.js.",
+    "email": "webdevproject@srmist.edu.in",
+    "requiredSkills": ["React", "JavaScript", "Git", "Node.js"]
+  },
+  {
+    "id": "t2",
+    "name": "ML Research Group",
+    "description": "Exploring machine learning models for predictive analytics.",
+    "email": "mlresearch@srmist.edu.in",
+    "requiredSkills": ["Python", "Machine Learning", "Data Analysis"]
+  },
+  {
+    "id": "t3",
+    "name": "IoT Lab Team",
+    "description": "Designing smart campus sensor systems using ESP32.",
+    "email": "iotlab@srmist.edu.in",
+    "requiredSkills": ["IoT", "Embedded Systems", "C", "Python"]
+  },
+  {
+    "id": "t4",
+    "name": "Full-Stack Squad",
+    "description": "End-to-end web app development with modern stack.",
+    "email": "fullstacksquad@srmist.edu.in",
+    "requiredSkills": ["React", "Node.js", "MongoDB", "REST APIs"]
+  },
+  {
+    "id": "t5",
+    "name": "System Design Study",
+    "description": "Deep-diving into scalable system architecture and DSA.",
+    "email": "sysdesign@srmist.edu.in",
+    "requiredSkills": ["Java", "DSA", "System Design", "Git"]
+  },
+  {
+    "id": "t6",
+    "name": "Documentation & PM",
+    "description": "Managing project documentation and agile workflows.",
+    "email": "docpm@srmist.edu.in",
+    "requiredSkills": ["Project Management", "Communication", "Documentation"]
+  },
+  {
+    "id": "t7",
+    "name": "Cybersecurity Club",
+    "description": "CTF challenges and ethical hacking practice.",
+    "email": "cybersec@srmist.edu.in",
+    "requiredSkills": ["Networking", "Linux", "Python", "Cryptography"]
+  },
+  {
+    "id": "t8",
+    "name": "Android Dev Team",
+    "description": "Building Android apps for campus utility.",
+    "email": "androidteam@srmist.edu.in",
+    "requiredSkills": ["Kotlin", "Android", "Firebase", "REST APIs"]
+  }
+]

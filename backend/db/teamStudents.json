@@ -1,0 +1,72 @@
+[
+  {
+    "id": "s1",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@srmist.edu.in",
+    "department": "CTECH",
+    "skills": ["React", "JavaScript", "UI/UX", "Git"]
+  },
+  {
+    "id": "s2",
+    "name": "Priya Singh",
+    "email": "priya.singh@srmist.edu.in",
+    "department": "IT",
+    "skills": ["Python", "Machine Learning", "Data Analysis", "Pandas"]
+  },
+  {
+    "id": "s3",
+    "name": "Rahul Verma",
+    "email": "rahul.verma@srmist.edu.in",
+    "department": "CSE",
+    "skills": ["Java", "DSA", "System Design", "Git"]
+  },
+  {
+    "id": "s4",
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@srmist.edu.in",
+    "department": "ECE",
+    "skills": ["IoT", "Embedded Systems", "C", "Python"]
+  },
+  {
+    "id": "s5",
+    "name": "Karthik R",
+    "email": "karthik.r@srmist.edu.in",
+    "department": "CTECH",
+    "skills": ["React", "Node.js", "MongoDB", "REST APIs"]
+  },
+  {
+    "id": "s6",
+    "name": "Ananya Gupta",
+    "email": "ananya.gupta@srmist.edu.in",
+    "department": "EEE",
+    "skills": ["Project Management", "Communication", "Documentation"]
+  },
+  {
+    "id": "s7",
+    "name": "Rohit Mehra",
+    "email": "rohit.mehra@srmist.edu.in",
+    "department": "CSE",
+    "skills": ["Python", "ML", "TensorFlow", "Data Analysis"]
+  },
+  {
+    "id": "s8",
+    "name": "Divya Nair",
+    "email": "divya.nair@srmist.edu.in",
+    "department": "IT",
+    "skills": ["Kotlin", "Android", "Firebase", "REST APIs"]
+  },
+  {
+    "id": "s9",
+    "name": "Arjun Pillai",
+    "email": "arjun.pillai@srmist.edu.in",
+    "department": "CSE",
+    "skills": ["Networking", "Linux", "Python", "Cryptography"]
+  },
+  {
+    "id": "s10",
+    "name": "Meera Krishnan",
+    "email": "meera.krishnan@srmist.edu.in",
+    "department": "CTECH",
+    "skills": ["React", "JavaScript", "Node.js", "MongoDB", "Git"]
+  }
+]

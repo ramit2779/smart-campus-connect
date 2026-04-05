@@ -1,0 +1,5002 @@
+[
+  {
+    "id": 1,
+    "name": "Siddharth Iyer",
+    "regNo": "RA25110030100490",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100490@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 75
+  },
+  {
+    "id": 2,
+    "name": "Anjali Pillai",
+    "regNo": "RA23110030100734",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100734@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 65
+  },
+  {
+    "id": 3,
+    "name": "Akshay Mehta",
+    "regNo": "RA24110030100717",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100717@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 76
+  },
+  {
+    "id": 4,
+    "name": "Raghav Gupta",
+    "regNo": "RA23110030100715",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100715@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 91
+  },
+  {
+    "id": 5,
+    "name": "Ramit Gupta",
+    "regNo": "RA23110030100580",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100580@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 77
+  },
+  {
+    "id": 6,
+    "name": "Raghav Joshi",
+    "regNo": "RA24110030100424",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100424@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 67
+  },
+  {
+    "id": 7,
+    "name": "Pooja Trivedi",
+    "regNo": "RA24110030100857",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100857@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 66
+  },
+  {
+    "id": 8,
+    "name": "Ayush Shah",
+    "regNo": "RA23110030100941",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100941@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 75
+  },
+  {
+    "id": 9,
+    "name": "Madhav Nair",
+    "regNo": "RA23110030100811",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100811@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 86
+  },
+  {
+    "id": 10,
+    "name": "Raghav Malhotra",
+    "regNo": "RA24110030100455",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100455@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 69
+  },
+  {
+    "id": 11,
+    "name": "Surya Joshi",
+    "regNo": "RA23110030100542",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100542@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 94
+  },
+  {
+    "id": 12,
+    "name": "Yash Sharma",
+    "regNo": "RA24110030100685",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100685@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 66
+  },
+  {
+    "id": 13,
+    "name": "Anvi Singh",
+    "regNo": "RA24110030100360",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100360@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 76
+  },
+  {
+    "id": 14,
+    "name": "Aarav Kulkarni",
+    "regNo": "RA25110030100728",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100728@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 96
+  },
+  {
+    "id": 15,
+    "name": "Sanjay Pawar",
+    "regNo": "RA25110030100768",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100768@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 65
+  },
+  {
+    "id": 16,
+    "name": "Nikhil Mistry",
+    "regNo": "RA24110030100829",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100829@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 92
+  },
+  {
+    "id": 17,
+    "name": "Vikram Dubey",
+    "regNo": "RA23110030100701",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100701@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 90
+  },
+  {
+    "id": 18,
+    "name": "Ishita Rao",
+    "regNo": "RA24110030100247",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100247@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 78
+  },
+  {
+    "id": 19,
+    "name": "Yash Deshmukh",
+    "regNo": "RA24110030100713",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100713@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 94
+  },
+  {
+    "id": 20,
+    "name": "Dhruv Pawar",
+    "regNo": "RA25110030100860",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100860@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 68
+  },
+  {
+    "id": 21,
+    "name": "Meera Verma",
+    "regNo": "RA22110030100372",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100372@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 95
+  },
+  {
+    "id": 22,
+    "name": "Anvi Desai",
+    "regNo": "RA25110030100987",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100987@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 83
+  },
+  {
+    "id": 23,
+    "name": "Siddharth Verma",
+    "regNo": "RA23110030100485",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100485@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 93
+  },
+  {
+    "id": 24,
+    "name": "Siddharth Dubey",
+    "regNo": "RA23110030100593",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100593@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 87
+  },
+  {
+    "id": 25,
+    "name": "Neha Trivedi",
+    "regNo": "RA22110030100956",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100956@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 80
+  },
+  {
+    "id": 26,
+    "name": "Meera Gupta",
+    "regNo": "RA24110030100395",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100395@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 98
+  },
+  {
+    "id": 27,
+    "name": "Aarav Khanna",
+    "regNo": "RA25110030100634",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100634@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 76
+  },
+  {
+    "id": 28,
+    "name": "Surya Singh",
+    "regNo": "RA25110030100396",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100396@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 85
+  },
+  {
+    "id": 29,
+    "name": "Madhav Nair",
+    "regNo": "RA23110030100066",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100066@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 82
+  },
+  {
+    "id": 30,
+    "name": "Riya Desai",
+    "regNo": "RA24110030100161",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100161@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 84
+  },
+  {
+    "id": 31,
+    "name": "Pooja Patel",
+    "regNo": "RA23110030100140",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100140@srmist.edu.in",
+    "cgpa": 6,
+    "attendance": 65
+  },
+  {
+    "id": 32,
+    "name": "Ayush Deshmukh",
+    "regNo": "RA24110030100317",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100317@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 94
+  },
+  {
+    "id": 33,
+    "name": "Ishaan Rao",
+    "regNo": "RA23110030100940",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100940@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 73
+  },
+  {
+    "id": 34,
+    "name": "Karan Patel",
+    "regNo": "RA23110030100757",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100757@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 96
+  },
+  {
+    "id": 35,
+    "name": "Dev Iyer",
+    "regNo": "RA23110030100447",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100447@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 80
+  },
+  {
+    "id": 36,
+    "name": "Madhav Bhatt",
+    "regNo": "RA23110030100923",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100923@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 80
+  },
+  {
+    "id": 37,
+    "name": "Varun Khanna",
+    "regNo": "RA23110030100362",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100362@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 90
+  },
+  {
+    "id": 38,
+    "name": "Tanvi Kapoor",
+    "regNo": "RA23110030100183",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100183@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 73
+  },
+  {
+    "id": 39,
+    "name": "Ayush Shah",
+    "regNo": "RA23110030100198",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100198@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 89
+  },
+  {
+    "id": 40,
+    "name": "Riya Rao",
+    "regNo": "RA23110030100320",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100320@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 71
+  },
+  {
+    "id": 41,
+    "name": "Neha Gupta",
+    "regNo": "RA25110030100795",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100795@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 93
+  },
+  {
+    "id": 42,
+    "name": "Saisha Sharma",
+    "regNo": "RA23110030100096",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100096@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 93
+  },
+  {
+    "id": 43,
+    "name": "Aryan Chavan",
+    "regNo": "RA25110030100394",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100394@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 83
+  },
+  {
+    "id": 44,
+    "name": "Raghav Mishra",
+    "regNo": "RA25110030100618",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100618@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 78
+  },
+  {
+    "id": 45,
+    "name": "Ved Mehta",
+    "regNo": "RA23110030100135",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100135@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 90
+  },
+  {
+    "id": 46,
+    "name": "Abhishek Agarwal",
+    "regNo": "RA25110030100169",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100169@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 72
+  },
+  {
+    "id": 47,
+    "name": "Karan Kapoor",
+    "regNo": "RA25110030100030",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100030@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 72
+  },
+  {
+    "id": 48,
+    "name": "Ayush Nair",
+    "regNo": "RA22110030100559",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100559@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 89
+  },
+  {
+    "id": 49,
+    "name": "Jashanveer Mandhan",
+    "regNo": "RA22110030100495",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100495@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 79
+  },
+  {
+    "id": 50,
+    "name": "Saisha Jain",
+    "regNo": "RA23110030100697",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100697@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 80
+  },
+  {
+    "id": 51,
+    "name": "Yash Iyer",
+    "regNo": "RA24110030100082",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100082@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 88
+  },
+  {
+    "id": 52,
+    "name": "Vishal Kulkarni",
+    "regNo": "RA24110030100627",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100627@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 92
+  },
+  {
+    "id": 53,
+    "name": "Riya Chavan",
+    "regNo": "RA25110030100843",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100843@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 82
+  },
+  {
+    "id": 54,
+    "name": "Shreya Mehta",
+    "regNo": "RA24110030100925",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100925@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 96
+  },
+  {
+    "id": 55,
+    "name": "Aditya Menon",
+    "regNo": "RA24110030100217",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100217@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 96
+  },
+  {
+    "id": 56,
+    "name": "Aarushi Gupta",
+    "regNo": "RA25110030100892",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100892@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 79
+  },
+  {
+    "id": 57,
+    "name": "Riya Nair",
+    "regNo": "RA22110030100379",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100379@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 90
+  },
+  {
+    "id": 58,
+    "name": "Dhruv Singh",
+    "regNo": "RA24110030100618",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100618@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 75
+  },
+  {
+    "id": 59,
+    "name": "Surya Kapoor",
+    "regNo": "RA22110030100523",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100523@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 95
+  },
+  {
+    "id": 60,
+    "name": "Tanvi Kumar",
+    "regNo": "RA25110030100560",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100560@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 83
+  },
+  {
+    "id": 61,
+    "name": "Advik Joshi",
+    "regNo": "RA23110030100781",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100781@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 67
+  },
+  {
+    "id": 62,
+    "name": "Ved Shah",
+    "regNo": "RA25110030100141",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100141@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 87
+  },
+  {
+    "id": 63,
+    "name": "Ishita Sharma",
+    "regNo": "RA24110030100954",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100954@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 98
+  },
+  {
+    "id": 64,
+    "name": "Jashanveer Bhatt",
+    "regNo": "RA24110030100309",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100309@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 97
+  },
+  {
+    "id": 65,
+    "name": "Deepak Patel",
+    "regNo": "RA25110030100569",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100569@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 78
+  },
+  {
+    "id": 66,
+    "name": "Myra Agarwal",
+    "regNo": "RA23110030100389",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100389@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 90
+  },
+  {
+    "id": 67,
+    "name": "Shreya Mandhan",
+    "regNo": "RA24110030100654",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100654@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 78
+  },
+  {
+    "id": 68,
+    "name": "Surya Mandhan",
+    "regNo": "RA23110030100723",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100723@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 94
+  },
+  {
+    "id": 69,
+    "name": "Kriti Singh",
+    "regNo": "RA22110030100232",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100232@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 77
+  },
+  {
+    "id": 70,
+    "name": "Pooja Reddy",
+    "regNo": "RA24110030100540",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100540@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 83
+  },
+  {
+    "id": 71,
+    "name": "Shreya Saxena",
+    "regNo": "RA22110030100188",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100188@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 86
+  },
+  {
+    "id": 72,
+    "name": "Anjali Agarwal",
+    "regNo": "RA22110030100181",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100181@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 80
+  },
+  {
+    "id": 73,
+    "name": "Ishaan Desai",
+    "regNo": "RA24110030100364",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100364@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 70
+  },
+  {
+    "id": 74,
+    "name": "Diya Sharma",
+    "regNo": "RA22110030100836",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100836@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 94
+  },
+  {
+    "id": 75,
+    "name": "Kavya Dwivedi",
+    "regNo": "RA24110030100997",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100997@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 90
+  },
+  {
+    "id": 76,
+    "name": "Ishita Nair",
+    "regNo": "RA24110030100828",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100828@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 96
+  },
+  {
+    "id": 77,
+    "name": "Vivaan Sharma",
+    "regNo": "RA23110030100724",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100724@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 95
+  },
+  {
+    "id": 78,
+    "name": "Aarushi Trivedi",
+    "regNo": "RA23110030100617",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100617@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 84
+  },
+  {
+    "id": 79,
+    "name": "Aditi Chopra",
+    "regNo": "RA22110030100459",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100459@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 86
+  },
+  {
+    "id": 80,
+    "name": "Vikram Kumar",
+    "regNo": "RA23110030100265",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100265@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 83
+  },
+  {
+    "id": 81,
+    "name": "Meera Khanna",
+    "regNo": "RA23110030100980",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100980@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 82
+  },
+  {
+    "id": 82,
+    "name": "Tanvi Kumar",
+    "regNo": "RA22110030100850",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100850@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 76
+  },
+  {
+    "id": 83,
+    "name": "Aryan Iyer",
+    "regNo": "RA22110030100851",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100851@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 93
+  },
+  {
+    "id": 84,
+    "name": "Kavya Mistry",
+    "regNo": "RA22110030100007",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100007@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 75
+  },
+  {
+    "id": 85,
+    "name": "Advik Nair",
+    "regNo": "RA24110030100724",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100724@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 89
+  },
+  {
+    "id": 86,
+    "name": "Yash Patel",
+    "regNo": "RA24110030100749",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100749@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 65
+  },
+  {
+    "id": 87,
+    "name": "Kriti Shah",
+    "regNo": "RA23110030100406",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100406@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 71
+  },
+  {
+    "id": 88,
+    "name": "Advik Chopra",
+    "regNo": "RA23110030100379",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100379@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 78
+  },
+  {
+    "id": 89,
+    "name": "Arjun Shah",
+    "regNo": "RA24110030100493",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100493@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 94
+  },
+  {
+    "id": 90,
+    "name": "Aryan Kumar",
+    "regNo": "RA22110030100095",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100095@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 95
+  },
+  {
+    "id": 91,
+    "name": "Priya Nambiar",
+    "regNo": "RA22110030100311",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100311@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 83
+  },
+  {
+    "id": 92,
+    "name": "Priya Mandhan",
+    "regNo": "RA22110030100330",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100330@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 96
+  },
+  {
+    "id": 93,
+    "name": "Karthik Singh",
+    "regNo": "RA25110030100505",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100505@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 69
+  },
+  {
+    "id": 94,
+    "name": "Ramit Reddy",
+    "regNo": "RA24110030100763",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100763@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 70
+  },
+  {
+    "id": 95,
+    "name": "Arun Khanna",
+    "regNo": "RA24110030100965",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100965@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 76
+  },
+  {
+    "id": 96,
+    "name": "Ramit Agarwal",
+    "regNo": "RA22110030100702",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100702@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 87
+  },
+  {
+    "id": 97,
+    "name": "Aarushi Sethi",
+    "regNo": "RA22110030100948",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100948@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 68
+  },
+  {
+    "id": 98,
+    "name": "Ramit Jain",
+    "regNo": "RA22110030100531",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100531@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 69
+  },
+  {
+    "id": 99,
+    "name": "Ved Pandey",
+    "regNo": "RA23110030100247",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100247@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 78
+  },
+  {
+    "id": 100,
+    "name": "Riya Sethi",
+    "regNo": "RA25110030100612",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100612@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 76
+  },
+  {
+    "id": 101,
+    "name": "Saisha Agarwal",
+    "regNo": "RA24110030100343",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100343@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 75
+  },
+  {
+    "id": 102,
+    "name": "Jashanveer Dwivedi",
+    "regNo": "RA24110030100180",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100180@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 86
+  },
+  {
+    "id": 103,
+    "name": "Karthik Gupta",
+    "regNo": "RA24110030100772",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100772@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 96
+  },
+  {
+    "id": 104,
+    "name": "Nikhil Pawar",
+    "regNo": "RA24110030100673",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100673@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 92
+  },
+  {
+    "id": 105,
+    "name": "Akshay Menon",
+    "regNo": "RA25110030100819",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100819@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 75
+  },
+  {
+    "id": 106,
+    "name": "Rohan Dubey",
+    "regNo": "RA25110030100816",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100816@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 74
+  },
+  {
+    "id": 107,
+    "name": "Deepak Shukla",
+    "regNo": "RA25110030100103",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100103@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 93
+  },
+  {
+    "id": 108,
+    "name": "Neha Desai",
+    "regNo": "RA24110030100636",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100636@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 91
+  },
+  {
+    "id": 109,
+    "name": "Deepak Jain",
+    "regNo": "RA23110030100563",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100563@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 98
+  },
+  {
+    "id": 110,
+    "name": "Arjun Nambiar",
+    "regNo": "RA22110030100457",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100457@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 83
+  },
+  {
+    "id": 111,
+    "name": "Rahul Malhotra",
+    "regNo": "RA22110030100806",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100806@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 76
+  },
+  {
+    "id": 112,
+    "name": "Surya Deshmukh",
+    "regNo": "RA25110030100694",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100694@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 77
+  },
+  {
+    "id": 113,
+    "name": "Akshay Bhatt",
+    "regNo": "RA23110030100532",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100532@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 75
+  },
+  {
+    "id": 114,
+    "name": "Varun Pawar",
+    "regNo": "RA23110030100668",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100668@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 66
+  },
+  {
+    "id": 115,
+    "name": "Rahul Singh",
+    "regNo": "RA22110030100334",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100334@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 82
+  },
+  {
+    "id": 116,
+    "name": "Rohan Deshmukh",
+    "regNo": "RA24110030100013",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100013@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 76
+  },
+  {
+    "id": 117,
+    "name": "Anjali Nair",
+    "regNo": "RA23110030100039",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100039@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 96
+  },
+  {
+    "id": 118,
+    "name": "Diya Shah",
+    "regNo": "RA25110030100933",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100933@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 87
+  },
+  {
+    "id": 119,
+    "name": "Ramit Tiwari",
+    "regNo": "RA25110030100328",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100328@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 70
+  },
+  {
+    "id": 120,
+    "name": "Raghav Pawar",
+    "regNo": "RA24110030100041",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100041@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 75
+  },
+  {
+    "id": 121,
+    "name": "Varun Kumar",
+    "regNo": "RA25110030100912",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100912@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 70
+  },
+  {
+    "id": 122,
+    "name": "Karthik Deshmukh",
+    "regNo": "RA23110030100738",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100738@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 97
+  },
+  {
+    "id": 123,
+    "name": "Neha Kapoor",
+    "regNo": "RA22110030100936",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100936@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 68
+  },
+  {
+    "id": 124,
+    "name": "Jashanveer Kapoor",
+    "regNo": "RA22110030100977",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100977@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 67
+  },
+  {
+    "id": 125,
+    "name": "Vivaan Pandey",
+    "regNo": "RA24110030100821",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100821@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 82
+  },
+  {
+    "id": 126,
+    "name": "Reyansh Nair",
+    "regNo": "RA23110030100390",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100390@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 69
+  },
+  {
+    "id": 127,
+    "name": "Pooja Sharma",
+    "regNo": "RA24110030100227",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100227@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 72
+  },
+  {
+    "id": 128,
+    "name": "Deepak Agarwal",
+    "regNo": "RA23110030100081",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100081@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 78
+  },
+  {
+    "id": 129,
+    "name": "Akshay Menon",
+    "regNo": "RA25110030100285",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100285@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 83
+  },
+  {
+    "id": 130,
+    "name": "Deepak Patel",
+    "regNo": "RA24110030100969",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100969@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 80
+  },
+  {
+    "id": 131,
+    "name": "Madhav Khanna",
+    "regNo": "RA25110030100003",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100003@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 94
+  },
+  {
+    "id": 132,
+    "name": "Kavya Reddy",
+    "regNo": "RA25110030100967",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100967@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 76
+  },
+  {
+    "id": 133,
+    "name": "Kavya Nambiar",
+    "regNo": "RA22110030100398",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100398@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 71
+  },
+  {
+    "id": 134,
+    "name": "Dhruv Singh",
+    "regNo": "RA22110030100679",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100679@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 82
+  },
+  {
+    "id": 135,
+    "name": "Raghav Reddy",
+    "regNo": "RA24110030100561",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100561@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 68
+  },
+  {
+    "id": 136,
+    "name": "Meera Deshmukh",
+    "regNo": "RA23110030100959",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100959@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 81
+  },
+  {
+    "id": 137,
+    "name": "Karthik Chopra",
+    "regNo": "RA25110030100128",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100128@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 71
+  },
+  {
+    "id": 138,
+    "name": "Nikhil Kumar",
+    "regNo": "RA23110030100222",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100222@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 87
+  },
+  {
+    "id": 139,
+    "name": "Karthik Shah",
+    "regNo": "RA25110030100907",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100907@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 92
+  },
+  {
+    "id": 140,
+    "name": "Madhav Mehta",
+    "regNo": "RA25110030100701",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100701@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 97
+  },
+  {
+    "id": 141,
+    "name": "Nikhil Sethi",
+    "regNo": "RA24110030100323",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100323@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 92
+  },
+  {
+    "id": 142,
+    "name": "Karthik Kumar",
+    "regNo": "RA25110030100838",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100838@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 68
+  },
+  {
+    "id": 143,
+    "name": "Dhruv Jain",
+    "regNo": "RA25110030100636",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100636@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 83
+  },
+  {
+    "id": 144,
+    "name": "Aarushi Patel",
+    "regNo": "RA22110030100628",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100628@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 82
+  },
+  {
+    "id": 145,
+    "name": "Nikhil Bhatt",
+    "regNo": "RA22110030100871",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100871@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 65
+  },
+  {
+    "id": 146,
+    "name": "Kriti Nair",
+    "regNo": "RA23110030100796",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100796@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 74
+  },
+  {
+    "id": 147,
+    "name": "Ved Dubey",
+    "regNo": "RA22110030100097",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100097@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 89
+  },
+  {
+    "id": 148,
+    "name": "Myra Mistry",
+    "regNo": "RA22110030100220",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100220@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 98
+  },
+  {
+    "id": 149,
+    "name": "Arjun Jain",
+    "regNo": "RA24110030100499",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100499@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 92
+  },
+  {
+    "id": 150,
+    "name": "Tanvi Pillai",
+    "regNo": "RA22110030100573",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100573@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 69
+  },
+  {
+    "id": 151,
+    "name": "Tanvi Verma",
+    "regNo": "RA24110030100130",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100130@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 86
+  },
+  {
+    "id": 152,
+    "name": "Aniket Deshmukh",
+    "regNo": "RA23110030100150",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100150@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 78
+  },
+  {
+    "id": 153,
+    "name": "Aditya Tiwari",
+    "regNo": "RA23110030100728",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100728@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 89
+  },
+  {
+    "id": 154,
+    "name": "Varun Singh",
+    "regNo": "RA22110030100616",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100616@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 93
+  },
+  {
+    "id": 155,
+    "name": "Akshay Malhotra",
+    "regNo": "RA24110030100355",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100355@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 96
+  },
+  {
+    "id": 156,
+    "name": "Vishal Mistry",
+    "regNo": "RA25110030100735",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100735@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 66
+  },
+  {
+    "id": 157,
+    "name": "Anvi Khanna",
+    "regNo": "RA25110030100056",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100056@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 81
+  },
+  {
+    "id": 158,
+    "name": "Anvi Sethi",
+    "regNo": "RA23110030100908",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100908@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 79
+  },
+  {
+    "id": 159,
+    "name": "Ayush Kumar",
+    "regNo": "RA25110030100803",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100803@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 94
+  },
+  {
+    "id": 160,
+    "name": "Kavita Pandey",
+    "regNo": "RA22110030100427",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100427@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 97
+  },
+  {
+    "id": 161,
+    "name": "Diya Kapoor",
+    "regNo": "RA22110030100345",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100345@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 86
+  },
+  {
+    "id": 162,
+    "name": "Vivaan Joshi",
+    "regNo": "RA23110030100002",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100002@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 79
+  },
+  {
+    "id": 163,
+    "name": "Jashanveer Joshi",
+    "regNo": "RA22110030100634",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100634@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 85
+  },
+  {
+    "id": 164,
+    "name": "Madhav Desai",
+    "regNo": "RA22110030100087",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100087@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 95
+  },
+  {
+    "id": 165,
+    "name": "Yash Sethi",
+    "regNo": "RA25110030100661",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100661@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 65
+  },
+  {
+    "id": 166,
+    "name": "Sneha Patel",
+    "regNo": "RA22110030100545",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100545@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 90
+  },
+  {
+    "id": 167,
+    "name": "Kavita Saxena",
+    "regNo": "RA24110030100991",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100991@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 84
+  },
+  {
+    "id": 168,
+    "name": "Abhishek Kapoor",
+    "regNo": "RA23110030100720",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100720@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 65
+  },
+  {
+    "id": 169,
+    "name": "Advik Chopra",
+    "regNo": "RA25110030100323",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100323@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 66
+  },
+  {
+    "id": 170,
+    "name": "Riya Saxena",
+    "regNo": "RA25110030100327",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100327@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 83
+  },
+  {
+    "id": 171,
+    "name": "Rohan Agarwal",
+    "regNo": "RA25110030100001",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100001@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 81
+  },
+  {
+    "id": 172,
+    "name": "Arjun Reddy",
+    "regNo": "RA25110030100434",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100434@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 73
+  },
+  {
+    "id": 173,
+    "name": "Kriti Jain",
+    "regNo": "RA24110030100881",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100881@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 72
+  },
+  {
+    "id": 174,
+    "name": "Aarushi Pandey",
+    "regNo": "RA23110030100242",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100242@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 72
+  },
+  {
+    "id": 175,
+    "name": "Aarav Reddy",
+    "regNo": "RA23110030100637",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100637@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 75
+  },
+  {
+    "id": 176,
+    "name": "Aarushi Jain",
+    "regNo": "RA25110030100691",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100691@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 71
+  },
+  {
+    "id": 177,
+    "name": "Advik Reddy",
+    "regNo": "RA24110030100818",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100818@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 84
+  },
+  {
+    "id": 178,
+    "name": "Vikram Dwivedi",
+    "regNo": "RA25110030100599",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100599@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 83
+  },
+  {
+    "id": 179,
+    "name": "Ishaan Pawar",
+    "regNo": "RA25110030100563",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100563@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 68
+  },
+  {
+    "id": 180,
+    "name": "Aarav Menon",
+    "regNo": "RA25110030100581",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100581@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 75
+  },
+  {
+    "id": 181,
+    "name": "Karan Kumar",
+    "regNo": "RA25110030100369",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100369@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 80
+  },
+  {
+    "id": 182,
+    "name": "Ishaan Iyer",
+    "regNo": "RA24110030100488",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100488@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 65
+  },
+  {
+    "id": 183,
+    "name": "Pooja Pandey",
+    "regNo": "RA24110030100006",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100006@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 74
+  },
+  {
+    "id": 184,
+    "name": "Priya Trivedi",
+    "regNo": "RA22110030100390",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100390@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 83
+  },
+  {
+    "id": 185,
+    "name": "Kriti Saxena",
+    "regNo": "RA25110030100670",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100670@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 66
+  },
+  {
+    "id": 186,
+    "name": "Deepak Pandey",
+    "regNo": "RA22110030100828",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100828@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 72
+  },
+  {
+    "id": 187,
+    "name": "Aryan Reddy",
+    "regNo": "RA23110030100157",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100157@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 81
+  },
+  {
+    "id": 188,
+    "name": "Manish Mandhan",
+    "regNo": "RA23110030100809",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100809@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 79
+  },
+  {
+    "id": 189,
+    "name": "Kavya Bhatt",
+    "regNo": "RA22110030100377",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100377@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 66
+  },
+  {
+    "id": 190,
+    "name": "Sanjay Mandhan",
+    "regNo": "RA23110030100739",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100739@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 69
+  },
+  {
+    "id": 191,
+    "name": "Aditi Sharma",
+    "regNo": "RA23110030100259",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100259@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 67
+  },
+  {
+    "id": 192,
+    "name": "Aarav Trivedi",
+    "regNo": "RA22110030100199",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100199@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 79
+  },
+  {
+    "id": 193,
+    "name": "Shreya Dwivedi",
+    "regNo": "RA22110030100165",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100165@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 93
+  },
+  {
+    "id": 194,
+    "name": "Riya Chavan",
+    "regNo": "RA22110030100592",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100592@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 65
+  },
+  {
+    "id": 195,
+    "name": "Rahul Mishra",
+    "regNo": "RA22110030100493",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100493@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 84
+  },
+  {
+    "id": 196,
+    "name": "Vivaan Kapoor",
+    "regNo": "RA25110030100726",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100726@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 91
+  },
+  {
+    "id": 197,
+    "name": "Anjali Trivedi",
+    "regNo": "RA23110030100229",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100229@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 89
+  },
+  {
+    "id": 198,
+    "name": "Manish Reddy",
+    "regNo": "RA24110030100367",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100367@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 81
+  },
+  {
+    "id": 199,
+    "name": "Meera Menon",
+    "regNo": "RA24110030100390",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100390@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 65
+  },
+  {
+    "id": 200,
+    "name": "Rajesh Mistry",
+    "regNo": "RA24110030100684",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100684@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 83
+  },
+  {
+    "id": 201,
+    "name": "Shreya Tiwari",
+    "regNo": "RA22110030100657",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100657@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 94
+  },
+  {
+    "id": 202,
+    "name": "Neha Pawar",
+    "regNo": "RA25110030100069",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100069@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 76
+  },
+  {
+    "id": 203,
+    "name": "Rohan Trivedi",
+    "regNo": "RA24110030100579",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100579@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 95
+  },
+  {
+    "id": 204,
+    "name": "Advik Shah",
+    "regNo": "RA24110030100656",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100656@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 70
+  },
+  {
+    "id": 205,
+    "name": "Manish Saxena",
+    "regNo": "RA22110030100886",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100886@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 71
+  },
+  {
+    "id": 206,
+    "name": "Rajesh Kumar",
+    "regNo": "RA23110030100582",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100582@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 72
+  },
+  {
+    "id": 207,
+    "name": "Siddharth Mishra",
+    "regNo": "RA24110030100706",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100706@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 71
+  },
+  {
+    "id": 208,
+    "name": "Karan Dubey",
+    "regNo": "RA23110030100257",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100257@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 77
+  },
+  {
+    "id": 209,
+    "name": "Meera Desai",
+    "regNo": "RA24110030100331",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100331@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 91
+  },
+  {
+    "id": 210,
+    "name": "Manish Iyer",
+    "regNo": "RA25110030100137",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100137@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 79
+  },
+  {
+    "id": 211,
+    "name": "Diya Joshi",
+    "regNo": "RA23110030100049",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100049@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 74
+  },
+  {
+    "id": 212,
+    "name": "Jashanveer Patel",
+    "regNo": "RA22110030100149",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100149@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 82
+  },
+  {
+    "id": 213,
+    "name": "Madhav Bhatt",
+    "regNo": "RA22110030100858",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100858@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 91
+  },
+  {
+    "id": 214,
+    "name": "Advik Nair",
+    "regNo": "RA24110030100933",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100933@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 77
+  },
+  {
+    "id": 215,
+    "name": "Neha Agarwal",
+    "regNo": "RA24110030100647",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100647@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 78
+  },
+  {
+    "id": 216,
+    "name": "Karthik Pillai",
+    "regNo": "RA23110030100556",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100556@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 92
+  },
+  {
+    "id": 217,
+    "name": "Varun Chavan",
+    "regNo": "RA25110030100554",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100554@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 69
+  },
+  {
+    "id": 218,
+    "name": "Aryan Rao",
+    "regNo": "RA24110030100388",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100388@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 75
+  },
+  {
+    "id": 219,
+    "name": "Dhruv Gupta",
+    "regNo": "RA23110030100861",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100861@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 72
+  },
+  {
+    "id": 220,
+    "name": "Abhishek Desai",
+    "regNo": "RA23110030100328",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100328@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 71
+  },
+  {
+    "id": 221,
+    "name": "Deepak Agarwal",
+    "regNo": "RA25110030100965",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100965@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 73
+  },
+  {
+    "id": 222,
+    "name": "Akshay Nambiar",
+    "regNo": "RA24110030100421",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100421@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 86
+  },
+  {
+    "id": 223,
+    "name": "Vikram Dubey",
+    "regNo": "RA23110030100264",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100264@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 91
+  },
+  {
+    "id": 224,
+    "name": "Advik Pandey",
+    "regNo": "RA22110030100040",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100040@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 72
+  },
+  {
+    "id": 225,
+    "name": "Vikram Nair",
+    "regNo": "RA22110030100791",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100791@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 84
+  },
+  {
+    "id": 226,
+    "name": "Ramit Chopra",
+    "regNo": "RA25110030100802",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100802@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 90
+  },
+  {
+    "id": 227,
+    "name": "Aniket Trivedi",
+    "regNo": "RA23110030100427",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100427@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 89
+  },
+  {
+    "id": 228,
+    "name": "Advik Singh",
+    "regNo": "RA22110030100194",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100194@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 66
+  },
+  {
+    "id": 229,
+    "name": "Neha Mishra",
+    "regNo": "RA23110030100963",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100963@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 82
+  },
+  {
+    "id": 230,
+    "name": "Aryan Shah",
+    "regNo": "RA24110030100507",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100507@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 84
+  },
+  {
+    "id": 231,
+    "name": "Ramit Deshmukh",
+    "regNo": "RA23110030100671",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100671@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 95
+  },
+  {
+    "id": 232,
+    "name": "Aditi Chopra",
+    "regNo": "RA25110030100051",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100051@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 67
+  },
+  {
+    "id": 233,
+    "name": "Aryan Desai",
+    "regNo": "RA25110030100766",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100766@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 69
+  },
+  {
+    "id": 234,
+    "name": "Kavya Kulkarni",
+    "regNo": "RA25110030100867",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100867@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 85
+  },
+  {
+    "id": 235,
+    "name": "Ishita Agarwal",
+    "regNo": "RA23110030100444",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100444@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 91
+  },
+  {
+    "id": 236,
+    "name": "Rahul Mehta",
+    "regNo": "RA22110030100452",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100452@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 93
+  },
+  {
+    "id": 237,
+    "name": "Ved Mandhan",
+    "regNo": "RA22110030100811",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100811@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 72
+  },
+  {
+    "id": 238,
+    "name": "Anjali Desai",
+    "regNo": "RA24110030100759",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100759@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 98
+  },
+  {
+    "id": 239,
+    "name": "Neha Malhotra",
+    "regNo": "RA25110030100848",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100848@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 94
+  },
+  {
+    "id": 240,
+    "name": "Ramit Tiwari",
+    "regNo": "RA24110030100392",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100392@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 97
+  },
+  {
+    "id": 241,
+    "name": "Anjali Reddy",
+    "regNo": "RA23110030100325",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100325@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 89
+  },
+  {
+    "id": 242,
+    "name": "Jashanveer Kapoor",
+    "regNo": "RA24110030100870",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100870@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 89
+  },
+  {
+    "id": 243,
+    "name": "Rahul Kulkarni",
+    "regNo": "RA25110030100823",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100823@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 76
+  },
+  {
+    "id": 244,
+    "name": "Sneha Shukla",
+    "regNo": "RA23110030100399",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100399@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 89
+  },
+  {
+    "id": 245,
+    "name": "Myra Sethi",
+    "regNo": "RA24110030100301",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100301@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 75
+  },
+  {
+    "id": 246,
+    "name": "Kriti Dubey",
+    "regNo": "RA22110030100056",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100056@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 90
+  },
+  {
+    "id": 247,
+    "name": "Abhishek Desai",
+    "regNo": "RA25110030100300",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100300@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 80
+  },
+  {
+    "id": 248,
+    "name": "Reyansh Mehta",
+    "regNo": "RA25110030100526",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100526@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 75
+  },
+  {
+    "id": 249,
+    "name": "Myra Dwivedi",
+    "regNo": "RA24110030100461",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100461@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 87
+  },
+  {
+    "id": 250,
+    "name": "Ayush Rao",
+    "regNo": "RA25110030100652",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100652@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 77
+  },
+  {
+    "id": 251,
+    "name": "Ishaan Kapoor",
+    "regNo": "RA23110030100214",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100214@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 91
+  },
+  {
+    "id": 252,
+    "name": "Aryan Mandhan",
+    "regNo": "RA23110030100971",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100971@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 94
+  },
+  {
+    "id": 253,
+    "name": "Myra Bhatt",
+    "regNo": "RA23110030100771",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100771@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 80
+  },
+  {
+    "id": 254,
+    "name": "Arjun Nambiar",
+    "regNo": "RA24110030100973",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100973@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 73
+  },
+  {
+    "id": 255,
+    "name": "Kavita Patel",
+    "regNo": "RA22110030100328",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100328@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 96
+  },
+  {
+    "id": 256,
+    "name": "Ananya Nambiar",
+    "regNo": "RA22110030100747",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100747@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 68
+  },
+  {
+    "id": 257,
+    "name": "Ananya Rao",
+    "regNo": "RA24110030100800",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100800@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 84
+  },
+  {
+    "id": 258,
+    "name": "Anvi Verma",
+    "regNo": "RA22110030100596",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100596@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 72
+  },
+  {
+    "id": 259,
+    "name": "Aarav Desai",
+    "regNo": "RA22110030100662",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100662@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 79
+  },
+  {
+    "id": 260,
+    "name": "Aditya Bhatt",
+    "regNo": "RA25110030100078",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100078@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 72
+  },
+  {
+    "id": 261,
+    "name": "Myra Desai",
+    "regNo": "RA24110030100463",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100463@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 71
+  },
+  {
+    "id": 262,
+    "name": "Arun Verma",
+    "regNo": "RA25110030100959",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100959@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 84
+  },
+  {
+    "id": 263,
+    "name": "Akshay Agarwal",
+    "regNo": "RA22110030100446",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100446@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 73
+  },
+  {
+    "id": 264,
+    "name": "Myra Deshmukh",
+    "regNo": "RA23110030100586",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100586@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 85
+  },
+  {
+    "id": 265,
+    "name": "Ayush Singh",
+    "regNo": "RA24110030100188",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100188@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 77
+  },
+  {
+    "id": 266,
+    "name": "Saisha Singh",
+    "regNo": "RA22110030100045",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100045@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 80
+  },
+  {
+    "id": 267,
+    "name": "Nikhil Pandey",
+    "regNo": "RA24110030100492",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100492@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 66
+  },
+  {
+    "id": 268,
+    "name": "Amrita Kapoor",
+    "regNo": "RA22110030100430",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100430@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 76
+  },
+  {
+    "id": 269,
+    "name": "Reyansh Kapoor",
+    "regNo": "RA25110030100940",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100940@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 73
+  },
+  {
+    "id": 270,
+    "name": "Manish Mehta",
+    "regNo": "RA25110030100557",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100557@srmist.edu.in",
+    "cgpa": 6,
+    "attendance": 79
+  },
+  {
+    "id": 271,
+    "name": "Rohan Mishra",
+    "regNo": "RA23110030100293",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100293@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 86
+  },
+  {
+    "id": 272,
+    "name": "Reyansh Desai",
+    "regNo": "RA25110030100461",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100461@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 72
+  },
+  {
+    "id": 273,
+    "name": "Shreya Kulkarni",
+    "regNo": "RA24110030100887",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100887@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 85
+  },
+  {
+    "id": 274,
+    "name": "Ayush Menon",
+    "regNo": "RA22110030100521",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100521@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 65
+  },
+  {
+    "id": 275,
+    "name": "Dev Mistry",
+    "regNo": "RA24110030100512",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100512@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 71
+  },
+  {
+    "id": 276,
+    "name": "Arun Menon",
+    "regNo": "RA23110030100505",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100505@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 80
+  },
+  {
+    "id": 277,
+    "name": "Rahul Kapoor",
+    "regNo": "RA24110030100658",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100658@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 78
+  },
+  {
+    "id": 278,
+    "name": "Meera Mistry",
+    "regNo": "RA22110030100525",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100525@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 82
+  },
+  {
+    "id": 279,
+    "name": "Aditya Jain",
+    "regNo": "RA24110030100031",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100031@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 95
+  },
+  {
+    "id": 280,
+    "name": "Deepak Mistry",
+    "regNo": "RA22110030100944",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100944@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 96
+  },
+  {
+    "id": 281,
+    "name": "Diya Chavan",
+    "regNo": "RA25110030100805",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100805@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 90
+  },
+  {
+    "id": 282,
+    "name": "Abhishek Dwivedi",
+    "regNo": "RA24110030100620",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100620@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 79
+  },
+  {
+    "id": 283,
+    "name": "Kavita Nambiar",
+    "regNo": "RA25110030100792",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100792@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 90
+  },
+  {
+    "id": 284,
+    "name": "Ramit Gupta",
+    "regNo": "RA23110030100658",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100658@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 94
+  },
+  {
+    "id": 285,
+    "name": "Varun Bhatt",
+    "regNo": "RA22110030100418",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100418@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 86
+  },
+  {
+    "id": 286,
+    "name": "Diya Nair",
+    "regNo": "RA22110030100562",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100562@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 92
+  },
+  {
+    "id": 287,
+    "name": "Deepak Trivedi",
+    "regNo": "RA24110030100659",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100659@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 85
+  },
+  {
+    "id": 288,
+    "name": "Manish Chavan",
+    "regNo": "RA25110030100947",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100947@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 66
+  },
+  {
+    "id": 289,
+    "name": "Arjun Kumar",
+    "regNo": "RA25110030100307",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100307@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 77
+  },
+  {
+    "id": 290,
+    "name": "Rajesh Chopra",
+    "regNo": "RA22110030100133",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100133@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 94
+  },
+  {
+    "id": 291,
+    "name": "Arjun Dubey",
+    "regNo": "RA23110030100574",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100574@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 97
+  },
+  {
+    "id": 292,
+    "name": "Vishal Shah",
+    "regNo": "RA22110030100959",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100959@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 90
+  },
+  {
+    "id": 293,
+    "name": "Rahul Pandey",
+    "regNo": "RA22110030100950",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100950@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 88
+  },
+  {
+    "id": 294,
+    "name": "Riya Menon",
+    "regNo": "RA22110030100919",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100919@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 83
+  },
+  {
+    "id": 295,
+    "name": "Priya Kumar",
+    "regNo": "RA24110030100720",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100720@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 75
+  },
+  {
+    "id": 296,
+    "name": "Aditi Singh",
+    "regNo": "RA22110030100386",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100386@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 92
+  },
+  {
+    "id": 297,
+    "name": "Raghav Agarwal",
+    "regNo": "RA23110030100538",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100538@srmist.edu.in",
+    "cgpa": 6,
+    "attendance": 73
+  },
+  {
+    "id": 298,
+    "name": "Vishal Khanna",
+    "regNo": "RA24110030100384",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100384@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 85
+  },
+  {
+    "id": 299,
+    "name": "Nikhil Joshi",
+    "regNo": "RA22110030100664",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100664@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 89
+  },
+  {
+    "id": 300,
+    "name": "Vishal Singh",
+    "regNo": "RA25110030100699",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100699@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 96
+  },
+  {
+    "id": 301,
+    "name": "Ved Pawar",
+    "regNo": "RA24110030100848",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100848@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 95
+  },
+  {
+    "id": 302,
+    "name": "Anvi Jain",
+    "regNo": "RA24110030100386",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100386@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 84
+  },
+  {
+    "id": 303,
+    "name": "Reyansh Kapoor",
+    "regNo": "RA24110030100482",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100482@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 89
+  },
+  {
+    "id": 304,
+    "name": "Saisha Rao",
+    "regNo": "RA22110030100723",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100723@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 73
+  },
+  {
+    "id": 305,
+    "name": "Rajesh Dubey",
+    "regNo": "RA24110030100824",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100824@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 78
+  },
+  {
+    "id": 306,
+    "name": "Arun Saxena",
+    "regNo": "RA24110030100264",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100264@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 81
+  },
+  {
+    "id": 307,
+    "name": "Sneha Kapoor",
+    "regNo": "RA23110030100117",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100117@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 96
+  },
+  {
+    "id": 308,
+    "name": "Pooja Nambiar",
+    "regNo": "RA25110030100302",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100302@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 80
+  },
+  {
+    "id": 309,
+    "name": "Dhruv Dubey",
+    "regNo": "RA25110030100085",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100085@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 96
+  },
+  {
+    "id": 310,
+    "name": "Raghav Bhatt",
+    "regNo": "RA22110030100762",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100762@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 65
+  },
+  {
+    "id": 311,
+    "name": "Sneha Menon",
+    "regNo": "RA23110030100171",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100171@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 67
+  },
+  {
+    "id": 312,
+    "name": "Vikram Mishra",
+    "regNo": "RA23110030100360",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100360@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 66
+  },
+  {
+    "id": 313,
+    "name": "Manish Kumar",
+    "regNo": "RA23110030100698",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100698@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 65
+  },
+  {
+    "id": 314,
+    "name": "Aditya Verma",
+    "regNo": "RA23110030100224",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100224@srmist.edu.in",
+    "cgpa": 6,
+    "attendance": 98
+  },
+  {
+    "id": 315,
+    "name": "Akshay Deshmukh",
+    "regNo": "RA24110030100764",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100764@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 79
+  },
+  {
+    "id": 316,
+    "name": "Aditi Singh",
+    "regNo": "RA23110030100813",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100813@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 87
+  },
+  {
+    "id": 317,
+    "name": "Kavya Patel",
+    "regNo": "RA25110030100148",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100148@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 88
+  },
+  {
+    "id": 318,
+    "name": "Karthik Desai",
+    "regNo": "RA23110030100998",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100998@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 81
+  },
+  {
+    "id": 319,
+    "name": "Ishita Malhotra",
+    "regNo": "RA24110030100068",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100068@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 83
+  },
+  {
+    "id": 320,
+    "name": "Sneha Reddy",
+    "regNo": "RA23110030100515",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100515@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 75
+  },
+  {
+    "id": 321,
+    "name": "Meera Gupta",
+    "regNo": "RA25110030100425",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100425@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 93
+  },
+  {
+    "id": 322,
+    "name": "Riya Rao",
+    "regNo": "RA23110030100717",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100717@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 74
+  },
+  {
+    "id": 323,
+    "name": "Ramit Sharma",
+    "regNo": "RA22110030100275",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100275@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 72
+  },
+  {
+    "id": 324,
+    "name": "Advik Singh",
+    "regNo": "RA24110030100102",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100102@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 79
+  },
+  {
+    "id": 325,
+    "name": "Saisha Mistry",
+    "regNo": "RA25110030100124",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100124@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 76
+  },
+  {
+    "id": 326,
+    "name": "Nikhil Dwivedi",
+    "regNo": "RA23110030100520",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100520@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 88
+  },
+  {
+    "id": 327,
+    "name": "Saisha Kulkarni",
+    "regNo": "RA24110030100622",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100622@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 66
+  },
+  {
+    "id": 328,
+    "name": "Reyansh Chopra",
+    "regNo": "RA23110030100061",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100061@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 78
+  },
+  {
+    "id": 329,
+    "name": "Anvi Kumar",
+    "regNo": "RA25110030100506",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100506@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 97
+  },
+  {
+    "id": 330,
+    "name": "Aarav Patel",
+    "regNo": "RA25110030100058",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100058@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 85
+  },
+  {
+    "id": 331,
+    "name": "Jashanveer Gupta",
+    "regNo": "RA24110030100353",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100353@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 81
+  },
+  {
+    "id": 332,
+    "name": "Rohan Jain",
+    "regNo": "RA25110030100021",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100021@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 87
+  },
+  {
+    "id": 333,
+    "name": "Saisha Shah",
+    "regNo": "RA23110030100687",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100687@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 92
+  },
+  {
+    "id": 334,
+    "name": "Saisha Gupta",
+    "regNo": "RA24110030100425",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100425@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 82
+  },
+  {
+    "id": 335,
+    "name": "Varun Agarwal",
+    "regNo": "RA22110030100633",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100633@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 68
+  },
+  {
+    "id": 336,
+    "name": "Rahul Kulkarni",
+    "regNo": "RA24110030100208",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100208@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 72
+  },
+  {
+    "id": 337,
+    "name": "Aditya Singh",
+    "regNo": "RA25110030100723",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100723@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 93
+  },
+  {
+    "id": 338,
+    "name": "Aditi Sharma",
+    "regNo": "RA24110030100087",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100087@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 65
+  },
+  {
+    "id": 339,
+    "name": "Aniket Kulkarni",
+    "regNo": "RA25110030100482",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100482@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 82
+  },
+  {
+    "id": 340,
+    "name": "Riya Rao",
+    "regNo": "RA23110030100663",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100663@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 81
+  },
+  {
+    "id": 341,
+    "name": "Amrita Sethi",
+    "regNo": "RA25110030100277",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100277@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 67
+  },
+  {
+    "id": 342,
+    "name": "Diya Kapoor",
+    "regNo": "RA23110030100127",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100127@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 92
+  },
+  {
+    "id": 343,
+    "name": "Meera Malhotra",
+    "regNo": "RA25110030100913",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100913@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 65
+  },
+  {
+    "id": 344,
+    "name": "Surya Khanna",
+    "regNo": "RA22110030100375",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100375@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 91
+  },
+  {
+    "id": 345,
+    "name": "Sneha Malhotra",
+    "regNo": "RA25110030100707",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100707@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 82
+  },
+  {
+    "id": 346,
+    "name": "Ramit Reddy",
+    "regNo": "RA25110030100271",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100271@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 69
+  },
+  {
+    "id": 347,
+    "name": "Vivaan Dwivedi",
+    "regNo": "RA24110030100093",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100093@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 88
+  },
+  {
+    "id": 348,
+    "name": "Surya Kumar",
+    "regNo": "RA23110030100916",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100916@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 77
+  },
+  {
+    "id": 349,
+    "name": "Dev Nambiar",
+    "regNo": "RA23110030100074",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100074@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 93
+  },
+  {
+    "id": 350,
+    "name": "Kriti Desai",
+    "regNo": "RA22110030100190",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100190@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 86
+  },
+  {
+    "id": 351,
+    "name": "Karthik Pillai",
+    "regNo": "RA25110030100992",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100992@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 92
+  },
+  {
+    "id": 352,
+    "name": "Rahul Nair",
+    "regNo": "RA25110030100888",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100888@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 71
+  },
+  {
+    "id": 353,
+    "name": "Pooja Shukla",
+    "regNo": "RA23110030100954",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100954@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 89
+  },
+  {
+    "id": 354,
+    "name": "Anjali Pillai",
+    "regNo": "RA25110030100335",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100335@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 97
+  },
+  {
+    "id": 355,
+    "name": "Kavita Joshi",
+    "regNo": "RA25110030100885",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100885@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 66
+  },
+  {
+    "id": 356,
+    "name": "Anjali Patel",
+    "regNo": "RA23110030100885",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100885@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 66
+  },
+  {
+    "id": 357,
+    "name": "Aniket Dubey",
+    "regNo": "RA25110030100578",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100578@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 69
+  },
+  {
+    "id": 358,
+    "name": "Ananya Pawar",
+    "regNo": "RA23110030100504",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100504@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 94
+  },
+  {
+    "id": 359,
+    "name": "Kavita Rao",
+    "regNo": "RA25110030100326",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100326@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 95
+  },
+  {
+    "id": 360,
+    "name": "Karthik Kumar",
+    "regNo": "RA22110030100710",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100710@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 76
+  },
+  {
+    "id": 361,
+    "name": "Amrita Kulkarni",
+    "regNo": "RA25110030100057",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100057@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 85
+  },
+  {
+    "id": 362,
+    "name": "Vishal Shukla",
+    "regNo": "RA22110030100206",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100206@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 88
+  },
+  {
+    "id": 363,
+    "name": "Saisha Dwivedi",
+    "regNo": "RA23110030100764",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100764@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 69
+  },
+  {
+    "id": 364,
+    "name": "Neha Saxena",
+    "regNo": "RA25110030100928",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100928@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 78
+  },
+  {
+    "id": 365,
+    "name": "Anvi Nambiar",
+    "regNo": "RA24110030100460",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100460@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 65
+  },
+  {
+    "id": 366,
+    "name": "Nikhil Sethi",
+    "regNo": "RA23110030100281",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100281@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 87
+  },
+  {
+    "id": 367,
+    "name": "Kriti Gupta",
+    "regNo": "RA24110030100294",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100294@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 66
+  },
+  {
+    "id": 368,
+    "name": "Ananya Pandey",
+    "regNo": "RA25110030100150",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100150@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 71
+  },
+  {
+    "id": 369,
+    "name": "Aarav Malhotra",
+    "regNo": "RA24110030100958",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100958@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 72
+  },
+  {
+    "id": 370,
+    "name": "Aditya Kapoor",
+    "regNo": "RA24110030100470",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100470@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 82
+  },
+  {
+    "id": 371,
+    "name": "Pooja Chopra",
+    "regNo": "RA24110030100394",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100394@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 79
+  },
+  {
+    "id": 372,
+    "name": "Ishita Mishra",
+    "regNo": "RA23110030100464",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100464@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 84
+  },
+  {
+    "id": 373,
+    "name": "Diya Malhotra",
+    "regNo": "RA22110030100478",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100478@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 89
+  },
+  {
+    "id": 374,
+    "name": "Meera Iyer",
+    "regNo": "RA25110030100624",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100624@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 68
+  },
+  {
+    "id": 375,
+    "name": "Varun Verma",
+    "regNo": "RA23110030100932",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100932@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 68
+  },
+  {
+    "id": 376,
+    "name": "Akshay Mistry",
+    "regNo": "RA22110030100697",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100697@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 76
+  },
+  {
+    "id": 377,
+    "name": "Rahul Kapoor",
+    "regNo": "RA25110030100345",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100345@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 95
+  },
+  {
+    "id": 378,
+    "name": "Shreya Sethi",
+    "regNo": "RA23110030100251",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100251@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 94
+  },
+  {
+    "id": 379,
+    "name": "Riya Mehta",
+    "regNo": "RA22110030100789",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100789@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 73
+  },
+  {
+    "id": 380,
+    "name": "Surya Singh",
+    "regNo": "RA24110030100114",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100114@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 84
+  },
+  {
+    "id": 381,
+    "name": "Karan Mistry",
+    "regNo": "RA25110030100559",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100559@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 78
+  },
+  {
+    "id": 382,
+    "name": "Rajesh Reddy",
+    "regNo": "RA22110030100131",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100131@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 94
+  },
+  {
+    "id": 383,
+    "name": "Dev Trivedi",
+    "regNo": "RA23110030100007",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100007@srmist.edu.in",
+    "cgpa": 8.6,
+    "attendance": 86
+  },
+  {
+    "id": 384,
+    "name": "Myra Patel",
+    "regNo": "RA25110030100607",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100607@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 92
+  },
+  {
+    "id": 385,
+    "name": "Arun Pandey",
+    "regNo": "RA22110030100343",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100343@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 71
+  },
+  {
+    "id": 386,
+    "name": "Siddharth Reddy",
+    "regNo": "RA25110030100354",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100354@srmist.edu.in",
+    "cgpa": 9.5,
+    "attendance": 87
+  },
+  {
+    "id": 387,
+    "name": "Amrita Patel",
+    "regNo": "RA22110030100676",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100676@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 97
+  },
+  {
+    "id": 388,
+    "name": "Aryan Rao",
+    "regNo": "RA24110030100545",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100545@srmist.edu.in",
+    "cgpa": 9,
+    "attendance": 77
+  },
+  {
+    "id": 389,
+    "name": "Rohan Pawar",
+    "regNo": "RA22110030100252",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100252@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 77
+  },
+  {
+    "id": 390,
+    "name": "Yash Desai",
+    "regNo": "RA23110030100779",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100779@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 97
+  },
+  {
+    "id": 391,
+    "name": "Aniket Pandey",
+    "regNo": "RA24110030100530",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100530@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 88
+  },
+  {
+    "id": 392,
+    "name": "Dev Gupta",
+    "regNo": "RA23110030100536",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100536@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 94
+  },
+  {
+    "id": 393,
+    "name": "Kavita Bhatt",
+    "regNo": "RA22110030100537",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100537@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 96
+  },
+  {
+    "id": 394,
+    "name": "Kriti Malhotra",
+    "regNo": "RA23110030100511",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100511@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 89
+  },
+  {
+    "id": 395,
+    "name": "Kavya Bhatt",
+    "regNo": "RA23110030100005",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100005@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 87
+  },
+  {
+    "id": 396,
+    "name": "Ayush Mishra",
+    "regNo": "RA22110030100349",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100349@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 84
+  },
+  {
+    "id": 397,
+    "name": "Ramit Chavan",
+    "regNo": "RA23110030100016",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100016@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 65
+  },
+  {
+    "id": 398,
+    "name": "Aditya Mistry",
+    "regNo": "RA23110030100078",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100078@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 67
+  },
+  {
+    "id": 399,
+    "name": "Advik Kapoor",
+    "regNo": "RA25110030100485",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100485@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 75
+  },
+  {
+    "id": 400,
+    "name": "Ramit Chopra",
+    "regNo": "RA24110030100860",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100860@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 87
+  },
+  {
+    "id": 401,
+    "name": "Pooja Iyer",
+    "regNo": "RA24110030100040",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100040@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 94
+  },
+  {
+    "id": 402,
+    "name": "Aditi Saxena",
+    "regNo": "RA25110030100684",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100684@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 84
+  },
+  {
+    "id": 403,
+    "name": "Madhav Iyer",
+    "regNo": "RA25110030100524",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100524@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 72
+  },
+  {
+    "id": 404,
+    "name": "Pooja Mistry",
+    "regNo": "RA25110030100363",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100363@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 69
+  },
+  {
+    "id": 405,
+    "name": "Saisha Sethi",
+    "regNo": "RA23110030100296",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100296@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 71
+  },
+  {
+    "id": 406,
+    "name": "Varun Malhotra",
+    "regNo": "RA22110030100566",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100566@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 74
+  },
+  {
+    "id": 407,
+    "name": "Deepak Chavan",
+    "regNo": "RA23110030100352",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100352@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 90
+  },
+  {
+    "id": 408,
+    "name": "Kavita Sharma",
+    "regNo": "RA22110030100912",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100912@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 95
+  },
+  {
+    "id": 409,
+    "name": "Aarav Tiwari",
+    "regNo": "RA25110030100397",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100397@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 79
+  },
+  {
+    "id": 410,
+    "name": "Rajesh Khanna",
+    "regNo": "RA24110030100249",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100249@srmist.edu.in",
+    "cgpa": 6.6,
+    "attendance": 98
+  },
+  {
+    "id": 411,
+    "name": "Rajesh Pandey",
+    "regNo": "RA25110030100767",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100767@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 82
+  },
+  {
+    "id": 412,
+    "name": "Vivaan Nair",
+    "regNo": "RA23110030100319",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100319@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 91
+  },
+  {
+    "id": 413,
+    "name": "Shreya Mistry",
+    "regNo": "RA23110030100562",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100562@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 88
+  },
+  {
+    "id": 414,
+    "name": "Amrita Kulkarni",
+    "regNo": "RA22110030100321",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100321@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 75
+  },
+  {
+    "id": 415,
+    "name": "Vikram Khanna",
+    "regNo": "RA22110030100376",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100376@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 86
+  },
+  {
+    "id": 416,
+    "name": "Ramit Shah",
+    "regNo": "RA22110030100296",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100296@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 86
+  },
+  {
+    "id": 417,
+    "name": "Manish Nambiar",
+    "regNo": "RA24110030100073",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100073@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 69
+  },
+  {
+    "id": 418,
+    "name": "Ishaan Joshi",
+    "regNo": "RA24110030100039",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100039@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 67
+  },
+  {
+    "id": 419,
+    "name": "Reyansh Mistry",
+    "regNo": "RA23110030100681",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100681@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 76
+  },
+  {
+    "id": 420,
+    "name": "Nikhil Pillai",
+    "regNo": "RA22110030100026",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100026@srmist.edu.in",
+    "cgpa": 6,
+    "attendance": 94
+  },
+  {
+    "id": 421,
+    "name": "Varun Trivedi",
+    "regNo": "RA23110030100019",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100019@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 69
+  },
+  {
+    "id": 422,
+    "name": "Ayush Pawar",
+    "regNo": "RA23110030100996",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100996@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 85
+  },
+  {
+    "id": 423,
+    "name": "Sanjay Malhotra",
+    "regNo": "RA24110030100486",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100486@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 82
+  },
+  {
+    "id": 424,
+    "name": "Karan Tiwari",
+    "regNo": "RA23110030100212",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100212@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 76
+  },
+  {
+    "id": 425,
+    "name": "Ayush Saxena",
+    "regNo": "RA24110030100533",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100533@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 74
+  },
+  {
+    "id": 426,
+    "name": "Riya Sharma",
+    "regNo": "RA24110030100071",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100071@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 71
+  },
+  {
+    "id": 427,
+    "name": "Raghav Dubey",
+    "regNo": "RA23110030100812",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100812@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 92
+  },
+  {
+    "id": 428,
+    "name": "Anvi Nambiar",
+    "regNo": "RA24110030100529",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100529@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 85
+  },
+  {
+    "id": 429,
+    "name": "Aditi Desai",
+    "regNo": "RA22110030100420",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100420@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 74
+  },
+  {
+    "id": 430,
+    "name": "Surya Iyer",
+    "regNo": "RA24110030100691",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100691@srmist.edu.in",
+    "cgpa": 8.4,
+    "attendance": 90
+  },
+  {
+    "id": 431,
+    "name": "Neha Jain",
+    "regNo": "RA25110030100571",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100571@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 78
+  },
+  {
+    "id": 432,
+    "name": "Ramit Mehta",
+    "regNo": "RA25110030100552",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100552@srmist.edu.in",
+    "cgpa": 6.2,
+    "attendance": 79
+  },
+  {
+    "id": 433,
+    "name": "Meera Iyer",
+    "regNo": "RA25110030100052",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100052@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 85
+  },
+  {
+    "id": 434,
+    "name": "Myra Pillai",
+    "regNo": "RA24110030100719",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100719@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 68
+  },
+  {
+    "id": 435,
+    "name": "Yash Sharma",
+    "regNo": "RA24110030100704",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100704@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 84
+  },
+  {
+    "id": 436,
+    "name": "Rajesh Mandhan",
+    "regNo": "RA22110030100260",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100260@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 94
+  },
+  {
+    "id": 437,
+    "name": "Arun Tiwari",
+    "regNo": "RA23110030100235",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100235@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 66
+  },
+  {
+    "id": 438,
+    "name": "Rohan Deshmukh",
+    "regNo": "RA22110030100353",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100353@srmist.edu.in",
+    "cgpa": 9.1,
+    "attendance": 67
+  },
+  {
+    "id": 439,
+    "name": "Pooja Malhotra",
+    "regNo": "RA24110030100573",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100573@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 95
+  },
+  {
+    "id": 440,
+    "name": "Sanjay Nambiar",
+    "regNo": "RA22110030100813",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100813@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 89
+  },
+  {
+    "id": 441,
+    "name": "Ishita Agarwal",
+    "regNo": "RA22110030100310",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100310@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 67
+  },
+  {
+    "id": 442,
+    "name": "Vivaan Kumar",
+    "regNo": "RA22110030100240",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100240@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 90
+  },
+  {
+    "id": 443,
+    "name": "Tanvi Pandey",
+    "regNo": "RA22110030100859",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100859@srmist.edu.in",
+    "cgpa": 7.5,
+    "attendance": 96
+  },
+  {
+    "id": 444,
+    "name": "Ananya Nair",
+    "regNo": "RA23110030100948",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100948@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 72
+  },
+  {
+    "id": 445,
+    "name": "Nikhil Sethi",
+    "regNo": "RA22110030100839",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100839@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 92
+  },
+  {
+    "id": 446,
+    "name": "Varun Kulkarni",
+    "regNo": "RA25110030100237",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100237@srmist.edu.in",
+    "cgpa": 7.9,
+    "attendance": 66
+  },
+  {
+    "id": 447,
+    "name": "Meera Menon",
+    "regNo": "RA23110030100440",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100440@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 83
+  },
+  {
+    "id": 448,
+    "name": "Deepak Malhotra",
+    "regNo": "RA22110030100638",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100638@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 65
+  },
+  {
+    "id": 449,
+    "name": "Varun Deshmukh",
+    "regNo": "RA23110030100935",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100935@srmist.edu.in",
+    "cgpa": 9.8,
+    "attendance": 94
+  },
+  {
+    "id": 450,
+    "name": "Meera Saxena",
+    "regNo": "RA22110030100146",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100146@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 77
+  },
+  {
+    "id": 451,
+    "name": "Karan Patel",
+    "regNo": "RA22110030100134",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100134@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 90
+  },
+  {
+    "id": 452,
+    "name": "Siddharth Dubey",
+    "regNo": "RA25110030100017",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100017@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 95
+  },
+  {
+    "id": 453,
+    "name": "Anvi Menon",
+    "regNo": "RA25110030100995",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100995@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 80
+  },
+  {
+    "id": 454,
+    "name": "Ved Singh",
+    "regNo": "RA22110030100313",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100313@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 90
+  },
+  {
+    "id": 455,
+    "name": "Saisha Joshi",
+    "regNo": "RA24110030100155",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100155@srmist.edu.in",
+    "cgpa": 7.4,
+    "attendance": 87
+  },
+  {
+    "id": 456,
+    "name": "Rajesh Sharma",
+    "regNo": "RA23110030100665",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100665@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 75
+  },
+  {
+    "id": 457,
+    "name": "Aarushi Deshmukh",
+    "regNo": "RA22110030100572",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100572@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 75
+  },
+  {
+    "id": 458,
+    "name": "Priya Khanna",
+    "regNo": "RA23110030100250",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100250@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 71
+  },
+  {
+    "id": 459,
+    "name": "Ramit Mishra",
+    "regNo": "RA22110030100015",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100015@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 85
+  },
+  {
+    "id": 460,
+    "name": "Sanjay Kumar",
+    "regNo": "RA23110030100041",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100041@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 86
+  },
+  {
+    "id": 461,
+    "name": "Siddharth Rao",
+    "regNo": "RA23110030100619",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100619@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 94
+  },
+  {
+    "id": 462,
+    "name": "Vishal Verma",
+    "regNo": "RA25110030100586",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100586@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 78
+  },
+  {
+    "id": 463,
+    "name": "Karan Menon",
+    "regNo": "RA25110030100523",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100523@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 88
+  },
+  {
+    "id": 464,
+    "name": "Ishaan Tiwari",
+    "regNo": "RA23110030100528",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100528@srmist.edu.in",
+    "cgpa": 6.4,
+    "attendance": 98
+  },
+  {
+    "id": 465,
+    "name": "Kriti Mehta",
+    "regNo": "RA24110030100667",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100667@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 96
+  },
+  {
+    "id": 466,
+    "name": "Ved Singh",
+    "regNo": "RA25110030100152",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100152@srmist.edu.in",
+    "cgpa": 6.3,
+    "attendance": 90
+  },
+  {
+    "id": 467,
+    "name": "Saisha Kulkarni",
+    "regNo": "RA23110030100165",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100165@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 67
+  },
+  {
+    "id": 468,
+    "name": "Rahul Patel",
+    "regNo": "RA25110030100118",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100118@srmist.edu.in",
+    "cgpa": 6.9,
+    "attendance": 81
+  },
+  {
+    "id": 469,
+    "name": "Kavya Desai",
+    "regNo": "RA23110030100911",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100911@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 71
+  },
+  {
+    "id": 470,
+    "name": "Ved Pillai",
+    "regNo": "RA22110030100078",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100078@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 96
+  },
+  {
+    "id": 471,
+    "name": "Aditya Deshmukh",
+    "regNo": "RA25110030100778",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100778@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 69
+  },
+  {
+    "id": 472,
+    "name": "Anvi Mistry",
+    "regNo": "RA24110030100484",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100484@srmist.edu.in",
+    "cgpa": 7.2,
+    "attendance": 83
+  },
+  {
+    "id": 473,
+    "name": "Raghav Malhotra",
+    "regNo": "RA23110030100023",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100023@srmist.edu.in",
+    "cgpa": 9.7,
+    "attendance": 74
+  },
+  {
+    "id": 474,
+    "name": "Anjali Rao",
+    "regNo": "RA25110030100519",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100519@srmist.edu.in",
+    "cgpa": 9.6,
+    "attendance": 78
+  },
+  {
+    "id": 475,
+    "name": "Ishaan Trivedi",
+    "regNo": "RA22110030100406",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100406@srmist.edu.in",
+    "cgpa": 7.3,
+    "attendance": 98
+  },
+  {
+    "id": 476,
+    "name": "Aniket Pillai",
+    "regNo": "RA25110030100002",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100002@srmist.edu.in",
+    "cgpa": 9.3,
+    "attendance": 67
+  },
+  {
+    "id": 477,
+    "name": "Aryan Singh",
+    "regNo": "RA24110030100822",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100822@srmist.edu.in",
+    "cgpa": 8.9,
+    "attendance": 96
+  },
+  {
+    "id": 478,
+    "name": "Diya Nair",
+    "regNo": "RA25110030100561",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100561@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 93
+  },
+  {
+    "id": 479,
+    "name": "Aarav Desai",
+    "regNo": "RA23110030100174",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100174@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 72
+  },
+  {
+    "id": 480,
+    "name": "Anvi Rao",
+    "regNo": "RA24110030100744",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100744@srmist.edu.in",
+    "cgpa": 6.5,
+    "attendance": 80
+  },
+  {
+    "id": 481,
+    "name": "Akshay Menon",
+    "regNo": "RA25110030100240",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100240@srmist.edu.in",
+    "cgpa": 6.1,
+    "attendance": 72
+  },
+  {
+    "id": 482,
+    "name": "Kavita Joshi",
+    "regNo": "RA24110030100037",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100037@srmist.edu.in",
+    "cgpa": 7,
+    "attendance": 74
+  },
+  {
+    "id": 483,
+    "name": "Aditya Reddy",
+    "regNo": "RA25110030100156",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100156@srmist.edu.in",
+    "cgpa": 8.2,
+    "attendance": 91
+  },
+  {
+    "id": 484,
+    "name": "Aditi Verma",
+    "regNo": "RA23110030100167",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100167@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 97
+  },
+  {
+    "id": 485,
+    "name": "Anvi Shah",
+    "regNo": "RA23110030100494",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100494@srmist.edu.in",
+    "cgpa": 8.1,
+    "attendance": 98
+  },
+  {
+    "id": 486,
+    "name": "Arun Dwivedi",
+    "regNo": "RA25110030100185",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100185@srmist.edu.in",
+    "cgpa": 8.5,
+    "attendance": 65
+  },
+  {
+    "id": 487,
+    "name": "Vikram Nambiar",
+    "regNo": "RA25110030100205",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100205@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 65
+  },
+  {
+    "id": 488,
+    "name": "Rohan Kapoor",
+    "regNo": "RA22110030100105",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100105@srmist.edu.in",
+    "cgpa": 7.7,
+    "attendance": 82
+  },
+  {
+    "id": 489,
+    "name": "Varun Trivedi",
+    "regNo": "RA24110030100356",
+    "year": 2024,
+    "department": "CTECH",
+    "email": "ra24110030100356@srmist.edu.in",
+    "cgpa": 6.7,
+    "attendance": 90
+  },
+  {
+    "id": 490,
+    "name": "Ishaan Mistry",
+    "regNo": "RA23110030100033",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100033@srmist.edu.in",
+    "cgpa": 7.8,
+    "attendance": 87
+  },
+  {
+    "id": 491,
+    "name": "Vivaan Nambiar",
+    "regNo": "RA25110030100072",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100072@srmist.edu.in",
+    "cgpa": 8.3,
+    "attendance": 95
+  },
+  {
+    "id": 492,
+    "name": "Siddharth Trivedi",
+    "regNo": "RA23110030100323",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100323@srmist.edu.in",
+    "cgpa": 8.8,
+    "attendance": 78
+  },
+  {
+    "id": 493,
+    "name": "Siddharth Joshi",
+    "regNo": "RA23110030100110",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100110@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 90
+  },
+  {
+    "id": 494,
+    "name": "Karthik Khanna",
+    "regNo": "RA22110030100844",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100844@srmist.edu.in",
+    "cgpa": 7.1,
+    "attendance": 74
+  },
+  {
+    "id": 495,
+    "name": "Rohan Rao",
+    "regNo": "RA25110030100764",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100764@srmist.edu.in",
+    "cgpa": 9.4,
+    "attendance": 65
+  },
+  {
+    "id": 496,
+    "name": "Deepak Saxena",
+    "regNo": "RA25110030100101",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100101@srmist.edu.in",
+    "cgpa": 8.7,
+    "attendance": 68
+  },
+  {
+    "id": 497,
+    "name": "Aryan Jain",
+    "regNo": "RA23110030100031",
+    "year": 2023,
+    "department": "CTECH",
+    "email": "ra23110030100031@srmist.edu.in",
+    "cgpa": 9.2,
+    "attendance": 74
+  },
+  {
+    "id": 498,
+    "name": "Rajesh Tiwari",
+    "regNo": "RA22110030100106",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100106@srmist.edu.in",
+    "cgpa": 6.8,
+    "attendance": 76
+  },
+  {
+    "id": 499,
+    "name": "Dev Khanna",
+    "regNo": "RA22110030100043",
+    "year": 2022,
+    "department": "CTECH",
+    "email": "ra22110030100043@srmist.edu.in",
+    "cgpa": 7.6,
+    "attendance": 93
+  },
+  {
+    "id": 500,
+    "name": "Amrita Kumar",
+    "regNo": "RA25110030100378",
+    "year": 2025,
+    "department": "CTECH",
+    "email": "ra25110030100378@srmist.edu.in",
+    "cgpa": 8,
+    "attendance": 83
+  }
+]
