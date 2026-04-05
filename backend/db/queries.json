@@ -1486,5 +1486,37 @@
     "priority": "Low",
     "status": "Open",
     "createdAt": "2026-04-05T14:40:23.666Z"
+  },
+  {
+    "id": "c9100e92-979e-4ea7-b485-9cb454acda37",
+    "title": "Hostel maintenance",
+    "description": "Requesting extended hours for exam preparation.",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-04-05T14:41:23.679Z"
+  },
+  {
+    "id": "5ce21a60-a4b5-4776-bf06-21501c58f292",
+    "title": "Lab equipment request",
+    "description": "Requesting extended hours for exam preparation.",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-04-05T14:41:38.678Z"
+  },
+  {
+    "id": "b19500c0-45b6-442e-b912-69d9499e3efa",
+    "title": "Library access hours",
+    "description": "Water supply issue in the common area.",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-04-05T14:41:53.673Z"
+  },
+  {
+    "id": "da43efbc-9d8d-4bf1-a690-b1222c4d30d0",
+    "title": "Library access hours",
+    "description": "Requesting extended hours for exam preparation.",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2026-04-05T14:42:38.675Z"
   }
 ]
